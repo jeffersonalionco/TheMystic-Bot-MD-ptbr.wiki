@@ -19,6 +19,8 @@ Si deseas contribuir al proyecto TheMystic-Bot-MD, aquí tienes algunas formas d
 
 ## Documentación para los usuarios
 
+
+
 ## Documentación del desarrollador
 Para obtener más información sobre cómo utilizar el bot, consulta la documentación disponible en este wiki.
 
