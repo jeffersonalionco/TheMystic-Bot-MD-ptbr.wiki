@@ -17,7 +17,9 @@ Si deseas contribuir al proyecto TheMystic-Bot-MD, aquí tienes algunas formas d
 - Sugiriendo nuevas características o mejoras.
 - Enviando solicitudes de extracción con correcciones o nuevas características.
 
-## Documentación
+## Documentación para los usuarios
+
+## Documentación del desarrollador
 Para obtener más información sobre cómo utilizar el bot, consulta la documentación disponible en este wiki.
 
 ## Contacto
