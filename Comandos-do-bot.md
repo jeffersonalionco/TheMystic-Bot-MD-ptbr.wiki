@@ -1,6 +1,6 @@
 # Comandos
 
-## Menus
+## ↳ Menus
 
 | Comando       | Descrição                                 | Status     |
 |---------------|-------------------------------------------|------------|
@@ -11,7 +11,7 @@
 | /langgroup    | Traduz as mensagens do grupo.            | Ativo     |
 
 
-## Sobre o Bot
+## ↳ Sobre o Bot
 
 | Comando                  | Descrição                                 | Status     |
 |--------------------------|-------------------------------------------|------------|
@@ -29,7 +29,7 @@
 | bot (sin prefijo)        | Acessa o bot sem prefixo.                 | Ativo      |
 
 
-## Sub-Bots
+## ↳ Sub-Bots
 
 | Comando                   | Descrição                                   | Status     |
 |---------------------------|---------------------------------------------|------------|
@@ -56,7 +56,7 @@
 | /disable antiprivado      | Desativa o anti-privação.                   | Ativo      |
 
 
-## Jogos
+## ↳ Jogos
 
 | Comando                           | Descrição                                                             | Status     |
 |-----------------------------------|-----------------------------------------------------------------------|------------|
@@ -91,7 +91,7 @@
 | /reto                             | Inicia o jogo "
 
 
-## Ativar ou Desativar Funções 
+## ↳ Ativar ou Desativar Funções 
 
 | Comando                                   | Descrição                                       | Status     |
 |-------------------------------------------|-------------------------------------------------|------------|
@@ -123,7 +123,7 @@
 | /disable *antidelete*                     | Desativa a proteção contra mensagens deletadas. | Ativo      |
 
 
-## Donwloads  
+## ↳ Donwloads  
 
 | Comando                                   | Descrição                                       | Status     |
 |-------------------------------------------|-------------------------------------------------|------------|
@@ -160,7 +160,7 @@
 | /xnxxdl *<url>*                           | Baixa vídeos do site pornô XNXX.                 | Ativo (🔞) |
 | /xvideosdl *<url>*                        | Baixa vídeos do site pornô Xvideos.              | Ativo (🔞) |
 
-## Buscadores
+## ↳ Buscadores
 
 | Comando                                   | Descrição                                       | Status     |
 |-------------------------------------------|-------------------------------------------------|------------|
@@ -178,7 +178,7 @@
 | /playstore *<txt>*                        | Pesquisa aplicativos na Google Play Store.      | Ativo      |
 
 
-## Grupos
+## ↳ Grupos
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -212,7 +212,7 @@
 | /admins *<txt>*                           | Lista os administradores do grupo.                    | Ativo      |
 
 
-## Convertidores
+## ↳ Convertidores
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -228,7 +228,7 @@
 | /tts *<efecto> <txt>*                     | Converte texto em fala com um efeito especificado.    | Ativo      |
 
 
-## Efeitos e Logos
+## ↳ Efeitos e Logos
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -244,7 +244,7 @@
 | /blur_                                   | Aplica um efeito de desfoque a uma imagem.            | Ativo      |
 
 
-## Frases e Textos
+## ↳ Frases e Textos
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -254,7 +254,7 @@
 | /historiaromantica                        | Gera uma história romântica curta.                    | Ativo      |
 
 
-## Aleatorio
+## ↳ Aleatorio
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -287,7 +287,7 @@
 | /randomprofile                           | Retorna uma imagem de um perfil aleatório.            | Ativo      |
 
 
-## Efeitos para Audios
+## ↳ Efeitos para Audios
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -305,7 +305,7 @@
 | /tupai                                   | Retorna uma imagem de tupai.                           | Ativo      |
 
 
-## Chats Anonimos
+## ↳ Chats Anonimos
 
 | Comando                | Descrição                             | Status     |
 |------------------------|---------------------------------------|------------|
@@ -315,7 +315,7 @@
 
 
 
-## Ferramentas 
+## ↳ Ferramentas 
 
 | Comando                                   | Descrição                                             | Status     |
 |-------------------------------------------|-------------------------------------------------------|------------|
@@ -349,7 +349,7 @@
 | /tiktokstalk                             | Obtém informações de perfil do TikTok.                | Ativo      |
 | /img                                     | Retorna uma imagem baseada no texto fornecido.        | Ativo      |
 
-## RPG Economia 
+## ↳ RPG Economia 
 
 | Comando                | Descrição                             | Status     |
 |------------------------|---------------------------------------|------------|
@@ -375,7 +375,7 @@
 | /unreg                 | Desregistra algo.                    | Ativo      |
 
 
-## Sticker
+## ↳ Sticker
 
 | Comando                  | Descrição                                        | Status     |
 |--------------------------|--------------------------------------------------|------------|
@@ -407,7 +407,7 @@
 | /stickerfilter           | Aplica um filtro a uma imagem para criar um sticker.| Ativo   |
 
 
-## Proprietario e Mods
+## ↳ Proprietario e Mods
 
 | Comando                      | Descrição                                           | Status     |
 |------------------------------|-----------------------------------------------------|------------|
